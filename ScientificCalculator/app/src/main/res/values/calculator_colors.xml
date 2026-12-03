@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="calc_background">#FF121821</color>
+    <color name="calc_display">#FF1C2430</color>
+    <color name="calc_text_primary">#FFF2F4F7</color>
+    <color name="calc_text_secondary">#FF8A94A6</color>
+    <color name="calc_accent">#FF4FC3F7</color>
+    <color name="calc_memory">#FFFFB74D</color>
+    <color name="btn_digit">#FF2A3442</color>
+    <color name="btn_operator">#FF3A4A5E</color>
+    <color name="btn_function">#FF1F2A38</color>
+    <color name="btn_memory">#FF262F3B</color>
+    <color name="btn_clear">#FFC0504D</color>
+</resources>

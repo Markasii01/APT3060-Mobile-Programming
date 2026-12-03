@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="auth_blue_dark">#FF1E3A8A</color>
+    <color name="auth_blue">#FF2563EB</color>
+    <color name="auth_purple">#FF6D28D9</color>
+    <color name="auth_gold">#FFFBBF24</color>
+    <color name="auth_green">#FF16A34A</color>
+    <color name="auth_red">#FFDC2626</color>
+    <color name="text_dark">#FF1F2937</color>
+    <color name="text_muted">#FF6B7280</color>
+
+    <!-- Field accent colours (outline / icon) and soft fills, as in the mockup -->
+    <color name="field_blue">#FF2563EB</color>
+    <color name="field_blue_bg">#FFEFF5FF</color>
+    <color name="field_teal">#FF0D9488</color>
+    <color name="field_teal_bg">#FFEDFAF7</color>
+    <color name="field_indigo">#FF4F46E5</color>
+    <color name="field_indigo_bg">#FFF0F0FF</color>
+    <color name="field_pink">#FFDB2777</color>
+    <color name="field_pink_bg">#FFFDF0F6</color>
+    <color name="field_green">#FF16A34A</color>
+    <color name="field_green_bg">#FFF0FBF3</color>
+    <color name="field_purple">#FF7C3AED</color>
+    <color name="field_purple_bg">#FFF6F1FF</color>
+    <color name="field_orange">#FFEA580C</color>
+    <color name="field_orange_bg">#FFFFF5EC</color>
+</resources>

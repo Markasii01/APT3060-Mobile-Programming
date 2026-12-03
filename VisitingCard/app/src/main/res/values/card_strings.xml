@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="logo_description">USIU-Africa logo</string>
+    <string name="institution_name">United States International University–Africa</string>
+    <string name="school_name">School of Science and Technology</string>
+    <string name="staff_name">Dr. Peter Anuoluwapo Gbadega</string>
+    <string name="designation">Professor</string>
+    <string name="address">Thika Road, USIU-Africa, Nairobi, Kenya</string>
+    <!-- Replace with the designated contact number and official email -->
+    <string name="mobile">+254 700 000 000</string>
+    <string name="email">pgbadega@usiu.ac.ke</string>
+</resources>

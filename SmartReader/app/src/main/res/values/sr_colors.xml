@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sr_navy">#FF1E2A78</color>
+    <color name="sr_purple">#FF7C3AED</color>
+    <color name="sr_blue">#FF2563EB</color>
+    <color name="sr_green">#FF16A34A</color>
+    <color name="sr_orange">#FFF59E0B</color>
+    <color name="sr_red">#FFDC2626</color>
+    <color name="sr_violet">#FF9333EA</color>
+    <color name="sr_text">#FF1F2937</color>
+    <color name="sr_muted">#FF6B7280</color>
+</resources>

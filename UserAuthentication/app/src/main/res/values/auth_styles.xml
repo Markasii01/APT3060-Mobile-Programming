@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App theme (referenced from AndroidManifest.xml) -->
+    <style name="Theme.UserAuth" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/auth_blue</item>
+        <item name="colorSecondary">@color/auth_green</item>
+        <item name="android:statusBarColor">@color/auth_blue_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Rounded outlined input field with a coloured icon and label -->
+    <style name="AuthField" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextAppearance">@style/AuthFieldLabel</item>
+    </style>
+
+    <style name="AuthFieldLabel" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="AuthFieldInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <!-- Big green action button -->
+    <style name="AuthButton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">58dp</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="backgroundTint">@color/auth_green</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">10dp</item>
+        <item name="iconSize">24dp</item>
+        <item name="iconTint">@android:color/white</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+</resources>

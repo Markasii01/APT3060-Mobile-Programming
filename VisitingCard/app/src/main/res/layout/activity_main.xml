@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main container: RelativeLayout (as required) -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_background"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+    <!-- The visiting card -->
+    <RelativeLayout
+        android:id="@+id/card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@drawable/card_background"
+        android:paddingStart="24dp"
+        android:paddingTop="24dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="28dp">
+
+        <!-- 1. Institution logo -->
+        <ImageView
+            android:id="@+id/ivLogo"
+            android:layout_width="wrap_content"
+            android:layout_height="90dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/logo_description"
+            android:scaleType="fitCenter"
+            android:src="@drawable/usiu_logo" />
+
+        <!-- 2. Institution name -->
+        <TextView
+            android:id="@+id/tvInstitution"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/ivLogo"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="@string/institution_name"
+            android:textColor="@color/usiu_blue"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- 3. Faculty / School -->
+        <TextView
+            android:id="@+id/tvSchool"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvInstitution"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="@string/school_name"
+            android:textColor="@color/text_muted"
+            android:textSize="15sp" />
+
+        <!-- 9. Divider: View, 4dp high -->
+        <View
+            android:id="@+id/divider"
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:layout_below="@id/tvSchool"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="18dp"
+            android:background="@color/usiu_gold" />
+
+        <!-- 4. Staff name -->
+        <TextView
+            android:id="@+id/tvStaffName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/divider"
+            android:gravity="center"
+            android:text="@string/staff_name"
+            android:textColor="@color/text_dark"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- 5. Designation -->
+        <TextView
+            android:id="@+id/tvDesignation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvStaffName"
+            android:layout_marginTop="2dp"
+            android:gravity="center"
+            android:letterSpacing="0.15"
+            android:text="@string/designation"
+            android:textAllCaps="true"
+            android:textColor="@color/usiu_blue"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- 6. Address -->
+        <TextView
+            android:id="@+id/tvAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvDesignation"
+            android:layout_marginTop="22dp"
+            android:drawableStart="@drawable/ic_location"
+            android:drawablePadding="12dp"
+            android:gravity="center_vertical"
+            android:text="@string/address"
+            android:textColor="@color/text_dark"
+            android:textSize="15sp" />
+
+        <!-- 7. Mobile number -->
+        <TextView
+            android:id="@+id/tvMobile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvAddress"
+            android:layout_marginTop="12dp"
+            android:autoLink="phone"
+            android:drawableStart="@drawable/ic_phone"
+            android:drawablePadding="12dp"
+            android:gravity="center_vertical"
+            android:text="@string/mobile"
+            android:textColor="@color/text_dark"
+            android:textColorLink="@color/text_dark"
+            android:textSize="15sp" />
+
+        <!-- 8. Email address -->
+        <TextView
+            android:id="@+id/tvEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvMobile"
+            android:layout_marginTop="12dp"
+            android:autoLink="email"
+            android:drawableStart="@drawable/ic_email"
+            android:drawablePadding="12dp"
+            android:gravity="center_vertical"
+            android:text="@string/email"
+            android:textColor="@color/text_dark"
+            android:textColorLink="@color/usiu_blue"
+            android:textSize="15sp" />
+    </RelativeLayout>
+</RelativeLayout>

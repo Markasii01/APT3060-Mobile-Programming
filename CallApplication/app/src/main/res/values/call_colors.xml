@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="call_blue_dark">#FF0B3D91</color>
+    <color name="call_blue">#FF1D6FE0</color>
+    <color name="key_blue">#FF1E6FE3</color>
+    <color name="call_green">#FF16A34A</color>
+    <color name="call_red">#FFDC2626</color>
+    <color name="call_orange">#FFF59E0B</color>
+    <color name="text_dark">#FF0F172A</color>
+    <color name="text_muted">#FF475569</color>
+</resources>

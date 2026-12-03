@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/screen_background"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <!-- 1. Title bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/header_background"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="22dp">
+
+        <ImageView
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:background="@drawable/green_circle"
+            android:contentDescription="@null"
+            android:padding="11dp"
+            android:src="@drawable/ic_call" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:text="My Call Application"
+            android:textColor="@android:color/white"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- Opens the list of saved numbers -->
+        <ImageButton
+            android:id="@+id/btnSavedNumbers"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Saved numbers"
+            android:src="@drawable/ic_history" />
+    </LinearLayout>
+
+    <!-- 2. Telephone number display -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginEnd="14dp"
+        android:background="@drawable/number_panel_background"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <ImageView
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_smartphone" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="Telephone Number"
+                android:textColor="@color/call_blue_dark"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="4dp"
+                android:background="@drawable/number_field_background"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="6dp">
+
+                <!-- Digits come only from the custom keypad, so the phone keyboard is disabled -->
+                <EditText
+                    android:id="@+id/etPhoneNumber"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:cursorVisible="false"
+                    android:focusable="false"
+                    android:gravity="center"
+                    android:hint="Enter number"
+                    android:importantForAutofill="no"
+                    android:inputType="phone"
+                    android:maxLength="15"
+                    android:singleLine="true"
+                    android:textColor="@color/text_dark"
+                    android:textColorHint="#FF94A3B8"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+                <!-- Tap: delete last digit. Long-press: clear all. -->
+                <ImageButton
+                    android:id="@+id/btnBackspace"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Delete last digit"
+                    android:src="@drawable/ic_backspace" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 3. Custom numeric keypad (GridLayout, 3 columns) -->
+    <GridLayout
+        android:id="@+id/keypad"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="14dp"
+        android:layout_weight="1"
+        android:columnCount="3"
+        android:rowCount="4">
+
+        <com.google.android.material.button.MaterialButton style="@style/KeypadButton" android:id="@+id/btn1" android:text="1" />
+        <com.google.android.material.button.MaterialButton style="@style/KeypadButton" android:id="@+id/btn2" android:text="2" />
+        <com.google.android.material.button.MaterialButton style="@style/KeypadButton" android:id="@+id/btn3" android:text="3" />
+        <com.google.android.material.button.MaterialButton style="@style/KeypadButton" android:id="@+id/btn4" android:text="4" />
+        <com.google.android.material.button.MaterialButton style="@style/KeypadButton" android:id="@+id/btn5" android:text="5" />
+        <com.google.android.material.button.MaterialButton style="@style/KeypadButton" android:id="@+id/btn6" android:text="6" />
+        <com.google.android.material.button.MaterialButton style="@style/KeypadButton" android:id="@+id/btn7" android:text="7" />
+        <com.google.android.material.button.MaterialButton style="@style/KeypadButton" android:id="@+id/btn8" android:text="8" />
+        <com.google.android.material.button.MaterialButton style="@style/KeypadButton" android:id="@+id/btn9" android:text="9" />
+        <com.google.android.material.button.MaterialButton style="@style/KeypadButton" android:id="@+id/btnStar" android:text="*" />
+        <com.google.android.material.button.MaterialButton style="@style/KeypadButton" android:id="@+id/btn0" android:text="0" />
+        <com.google.android.material.button.MaterialButton style="@style/KeypadButton" android:id="@+id/btnHash" android:text="#" />
+    </GridLayout>
+
+    <!-- 4–6. CLEAR, CALL, SAVE -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="84dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnClear"
+            style="@style/ActionButton"
+            android:text="Clear"
+            app:backgroundTint="@color/call_red"
+            app:icon="@drawable/ic_delete" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCall"
+            style="@style/ActionButton"
+            android:layout_weight="1.3"
+            android:text="Call"
+            android:textSize="22sp"
+            app:backgroundTint="@color/call_green"
+            app:icon="@drawable/ic_call"
+            app:iconSize="32dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave"
+            style="@style/ActionButton"
+            android:text="Save"
+            app:backgroundTint="@color/call_orange"
+            app:icon="@drawable/ic_save" />
+    </LinearLayout>
+
+    <!-- Status / feedback message -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="14dp"
+        android:background="@drawable/status_background"
+        android:drawableStart="@drawable/ic_check_circle"
+        android:drawablePadding="10dp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="8dp"
+        android:text="Enter a phone number and choose an action."
+        android:textColor="@color/text_dark"
+        android:textSize="14sp" />
+
+    <!-- Decorative footer wave -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/footer_background" />
+</LinearLayout>

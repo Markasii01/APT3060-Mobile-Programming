@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">SCIENTIFIC CALCULATOR</string>
+    <string name="expression_hint">0</string>
+    <string name="mode_deg">DEG</string>
+    <string name="mode_rad">RAD</string>
+    <string name="memory_indicator">M</string>
+</resources>

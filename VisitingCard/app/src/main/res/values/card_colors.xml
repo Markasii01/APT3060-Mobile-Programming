@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="usiu_blue">#FF2B3990</color>
+    <color name="usiu_gold">#FFFFC20E</color>
+    <color name="screen_background">#FFE9ECF3</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="text_dark">#FF1F2937</color>
+    <color name="text_muted">#FF5B6475</color>
+</resources>
